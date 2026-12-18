@@ -1,5 +1,12 @@
 # Changelog
 
+## [5.1.1](https://github.com/Arize-ai/phoenix/compare/arize-phoenix-client-v5.1.0...arize-phoenix-client-v5.1.1) (2026-12-18)
+
+
+### Bug Fixes
+
+* **client:** keep nested ATIF subagents in the parent trace across files ([#18826](https://github.com/Arize-ai/phoenix/issues/18826)) ([622acee](https://github.com/Arize-ai/phoenix/commit/622aceeb94fcbdb95a70ad235eba62291c0a992c))
+
 ## [5.1.0](https://github.com/Arize-ai/phoenix/compare/arize-phoenix-client-v5.0.0...arize-phoenix-client-v5.1.0) (2026-12-17)
 
 
